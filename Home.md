@@ -62,4 +62,4 @@ Please observe the folllowing additional licenses from software or media that th
 
 # Installation
 
-Please see our [Installation Guide].
+Please see our [[Installation Guide]].
