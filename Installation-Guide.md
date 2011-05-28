@@ -583,7 +583,7 @@ Then, direct your browser to your server hostname, with a "/effect/" URI.  Examp
 
 If you want the webserver's root directory to activate Effect, use a RedirectMatch directive in your Apache httpd.conf file, like this:
 
-``apache
+```apache
 	RedirectMatch ^/$ http://www.yourdomain.com/effect/
 ```
 
