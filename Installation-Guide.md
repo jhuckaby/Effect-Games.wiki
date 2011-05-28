@@ -1,5 +1,4 @@
-
-# Overview
+# Installation Guide
 
 Effect Server is designed to run on any UNIX variant, utilizing common open source software such as [Apache](http://httpd.apache.org/), [mod_perl](http://perl.apache.org/) and [ImageMagick](http://www.imagemagick.org/script/index.php).  It has been fully tested on 32-bit [Fedora](http://fedoraproject.org/) version 8.
 
@@ -587,5 +586,7 @@ If you want the webserver's root directory to activate Effect, use a RedirectMat
 ``apache
 	RedirectMatch ^/$ http://www.yourdomain.com/effect/
 ```
+
+Remember, a default administrator user was created with username "`admin`", password "`admin`".
 
 Have fun!
