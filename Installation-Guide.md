@@ -309,6 +309,18 @@ Also, the Effect Server software is setup to use user "`www`" for its Apache con
 	/usr/sbin/useradd -m -g www www
 ```
 
+If you choose to use your own `httpd.conf` file, make sure you activate the mod_perl module:
+
+```apache
+LoadModule perl_module modules/mod_perl.so
+```
+
+And also, make sure you include the `/effect/conf/apache.conf` file, which activates the engine at Apache startup:
+
+```apache
+Include /effect/conf/apache.conf
+```
+
 To start and stop Apache use these commands:
 
 ```bash
