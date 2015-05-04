@@ -8,7 +8,7 @@ The application server should have at least 2 GB of RAM (4 GB recommended), and 
 
 # Prerequisite Packages
 
-Please install the following [prerequisite packages](#prerequisite_packages), which should be available in your standard OS distribution or package manager:
+Please install the following [prerequisite packages](#prerequisite-packages), which should be available in your standard OS distribution or package manager:
 
 *	zlib-devel
 *	libxml2-devel
